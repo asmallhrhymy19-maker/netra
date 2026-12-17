@@ -10,7 +10,7 @@
 <br>
 
 <a href="https://t.me/Netra6_bot">
-  <img src="https://img.shields.io/badge/ربات_نصب_پنل_نترا-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="ربات نصب پنل نترا">
+  <img src="https://img.shields.io/badge/ربات نصب پنل نترا-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="ربات نصب پنل نترا">
 </a>
 
 <br><br>
