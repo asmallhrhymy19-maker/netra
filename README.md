@@ -1,70 +1,21 @@
-<div class="telegram-links">
+<h2 align="center">🚀 پنل نترا</h2>
 
-  <a href="https://t.me/Netra6_bot" target="_blank" class="telegram-btn bot">
-    <span>🤖</span>
-    <div>
-      <strong>ربات نصب پنل نترا</strong>
-      <small>ورود به ربات و نصب خودکار پنل</small>
-    </div>
+<p align="center">
+  برای نصب و استفاده از پنل نترا از لینک‌های زیر استفاده کنید.
+</p>
+
+<p align="center">
+  <a href="https://t.me/Netra6_bot">
+    <img src="https://img.shields.io/badge/🤖_ربات_نصب_پنل_نترا-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="ربات نصب پنل">
   </a>
+</p>
 
-  <a href="https://t.me/ommkko" target="_blank" class="telegram-btn channel">
-    <span>📢</span>
-    <div>
-      <strong>کانال اطلاع‌رسانی ما</strong>
-      <small>اخبار و آخرین اطلاعیه‌های نترا</small>
-    </div>
+<p align="center">
+  <a href="https://t.me/ommkko">
+    <img src="https://img.shields.io/badge/📢_کانال_اطلاع_رسانی_ما-7654D8?style=for-the-badge&logo=telegram&logoColor=white" alt="کانال اطلاع رسانی">
   </a>
+</p>
 
-</div>
-
-<style>
-.telegram-links {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-  margin: 20px auto;
-  max-width: 420px;
-}
-
-.telegram-btn {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  padding: 16px;
-  border-radius: 16px;
-  text-decoration: none;
-  color: white;
-  font-family: sans-serif;
-  transition: .3s;
-}
-
-.telegram-btn span {
-  font-size: 30px;
-}
-
-.telegram-btn strong {
-  display: block;
-  font-size: 15px;
-}
-
-.telegram-btn small {
-  display: block;
-  margin-top: 5px;
-  opacity: .8;
-  font-size: 12px;
-}
-
-.telegram-btn.bot {
-  background: linear-gradient(135deg,#229ED9,#1476B8);
-}
-
-.telegram-btn.channel {
-  background: linear-gradient(135deg,#7654D8,#4930A5);
-}
-
-.telegram-btn:hover {
-  transform: translateY(-3px);
-  filter: brightness(1.1);
-}
-</style>
+<p align="center">
+  اخبار و آخرین اطلاعیه‌های نترا
+</p>
